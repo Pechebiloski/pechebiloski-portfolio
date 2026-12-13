@@ -1,6 +1,6 @@
 
 import { useLayoutEffect, useState } from "react";
-import Hero from "./components/Hero";
+import Hero from "./components/Hero.jsx";
 import AboutSection from "./components/AboutSection";
 import ProjectsSection from "./components/ProjectsSection";
 import SkillsSection from "./components/SkillsSection";
