@@ -1,6 +1,6 @@
 import { ArrowUpRight } from "lucide-react";
-import studyOc from "../assets/images/study_oc.png";
-import walkingOc from "../assets/images/walking_oc.png";
+import studyOc from "../assets/images/study_oc-750.png";
+import walkingOc from "../assets/images/walking_oc-750.png";
 import { studyRepositories } from "../data/projects";
 import { journeyItems } from "../data/profile";
 import SectionHeading from "./SectionHeading";
@@ -9,7 +9,7 @@ export default function JourneySection() {
   return (
     <section className="portfolio-section journey-section" id="journey" aria-labelledby="journey-title">
       <div className="section-inner">
-        <div className="illustrated-heading illustrated-heading--journey">
+        <div className="illustrated-heading">
           <SectionHeading
             index="04"
             label="Formação e comunidade"
@@ -21,7 +21,8 @@ export default function JourneySection() {
             className="section-illustration section-illustration--walking"
             src={walkingOc}
             alt=""
-            aria-hidden="true"
+            width="598"
+            height="750"
             loading="lazy"
             decoding="async"
           />
@@ -46,7 +47,8 @@ export default function JourneySection() {
               className="study-illustration"
               src={studyOc}
               alt=""
-              aria-hidden="true"
+              width="750"
+              height="658"
               loading="lazy"
               decoding="async"
             />

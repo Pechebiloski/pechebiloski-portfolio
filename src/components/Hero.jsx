@@ -1,6 +1,6 @@
 
 import { Moon, Sparkles, Sun } from "lucide-react";
-import profilePic from "../assets/images/profile-pic.jpg";
+import profilePic from "../assets/images/profile-pic-1200.jpg";
 import "../styles/hero.css";
 
 export default function Hero({ theme, onToggleTheme }) {
@@ -37,7 +37,7 @@ export default function Hero({ theme, onToggleTheme }) {
         </div>
       </header>
 
-      <main className="hero-content">
+      <div className="hero-content">
         <div className="hero-copy">
           <div className="hero-eyebrow">
             <Sparkles size={16} />
@@ -87,6 +87,9 @@ export default function Hero({ theme, onToggleTheme }) {
               src={profilePic}
               alt="Fotografia de Peche"
               className="profile-photo"
+              width="1200"
+              height="1200"
+              fetchPriority="high"
             />
 
             <span className="photo-caption">that's me! ↗</span>
@@ -109,7 +112,7 @@ export default function Hero({ theme, onToggleTheme }) {
             <span>01—26</span>
           </div>
         </div>
-      </main>
+      </div>
 
       <footer className="hero-bottom">
         <span>SCROLL TO EXPLORE</span>

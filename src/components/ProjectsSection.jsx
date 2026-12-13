@@ -1,5 +1,5 @@
 import { ArrowUpRight } from "lucide-react";
-import writingOc from "../assets/images/writing_oc.png";
+import writingOc from "../assets/images/writing_oc-750.png";
 import { projects } from "../data/projects";
 import SectionHeading from "./SectionHeading";
 
@@ -13,6 +13,8 @@ function ProjectCard({ project }) {
               src: project.image,
               alt: project.imageAlt,
               label: project.imageLabel,
+              width: project.imageWidth,
+              height: project.imageHeight,
             },
           ]
         : [];
@@ -29,6 +31,8 @@ function ProjectCard({ project }) {
                 className="project-image"
                 src={image.src}
                 alt={image.alt}
+                width={image.width}
+                height={image.height}
                 loading="lazy"
                 decoding="async"
               />
@@ -75,7 +79,7 @@ export default function ProjectsSection() {
   return (
     <section className="portfolio-section projects-section" id="projects" aria-labelledby="projects-title">
       <div className="section-inner">
-        <div className="illustrated-heading illustrated-heading--projects">
+        <div className="illustrated-heading">
           <SectionHeading
             index="02"
             label="Projetos feitos por mim"
@@ -87,7 +91,8 @@ export default function ProjectsSection() {
             className="section-illustration section-illustration--writing"
             src={writingOc}
             alt=""
-            aria-hidden="true"
+            width="750"
+            height="728"
             loading="lazy"
             decoding="async"
           />

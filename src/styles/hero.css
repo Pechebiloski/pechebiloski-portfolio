@@ -215,23 +215,30 @@
   align-items: center;
   gap: 15px;
   padding: 14px 18px;
-  background: var(--ink);
-  color: var(--paper);
+  border: 1px solid var(--ink);
+  background: var(--pink);
+  color: var(--theme-lime-ink);
   text-decoration: none;
   font-family: "DM Mono", monospace;
   font-size: 0.72rem;
-  transition: background 0.2s, transform 0.2s;
+  box-shadow: 5px 5px 0 var(--ink);
+  font-weight: 700;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
 }
 
 .hero-button:hover {
-  background: var(--theme-link-hover);
-  transform: translateY(-3px);
+  background: var(--lime);
+  color: var(--theme-lime-ink);
+  box-shadow: 2px 2px 0 var(--ink);
+  transform: translate(3px, 3px);
 }
 
 .hero-text-link {
+  position: relative;
   display: inline-flex;
   align-items: center;
   gap: 8px;
+  padding-bottom: 5px;
   color: var(--ink);
   text-decoration: none;
   font-family: "DM Mono", monospace;
@@ -476,21 +483,6 @@
     flex-direction: column;
   }
 }
-.hero-button {
-  border: 1px solid var(--ink);
-  background: var(--pink);
-  color: var(--theme-lime-ink);
-  box-shadow: 5px 5px 0 var(--ink);
-  font-weight: 700;
-  transition: transform 0.2s ease, box-shadow 0.2s ease;
-}
-
-.hero-button:hover {
-  background: var(--lime);
-  color: var(--ink);
-  box-shadow: 2px 2px 0 var(--ink);
-  transform: translate(3px, 3px);
-}
 
 .button-arrow {
   display: inline-grid;
@@ -505,11 +497,6 @@
 
 .hero-button:hover .button-arrow {
   transform: rotate(45deg);
-}
-
-.hero-text-link {
-  position: relative;
-  padding-bottom: 5px;
 }
 
 .hero-text-link span {

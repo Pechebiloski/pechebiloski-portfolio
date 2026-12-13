@@ -1,6 +1,4 @@
 
-@import url("https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&display=swap");
-
 :root {
   color-scheme: light;
   --theme-ink: #252525;
@@ -9,8 +7,7 @@
   --theme-pink: #f2b5c2;
   --theme-lavender: #d9d0ec;
   --theme-lime: #d9f36a;
-  --theme-cyan: #b9e7e5;
-  --theme-surface: #f8f4ed;
+  --theme-cyan: #126d75;
   --theme-surface-muted: #e9e2d8;
   --theme-surface-pink: #f8e1e5;
   --theme-surface-lavender: #e2dcef;
@@ -20,7 +17,7 @@
   --theme-secondary-text: #514d52;
   --theme-link-hover: #9f3f5a;
   --theme-title-accent: #a3425d;
-  --theme-focus: #126d75;
+  --theme-focus: var(--theme-cyan);
   --theme-border-soft: rgb(37 37 37 / 20%);
   --theme-border-medium: rgb(37 37 37 / 35%);
   --theme-border-strong: rgb(37 37 37 / 45%);
@@ -54,7 +51,6 @@
   --theme-lavender: #453b54;
   --theme-lime: #d9f36a;
   --theme-cyan: #a8eeee;
-  --theme-surface: #252525;
   --theme-surface-muted: #1e1e1e;
   --theme-surface-pink: #38262d;
   --theme-surface-lavender: #30283b;
@@ -64,7 +60,7 @@
   --theme-secondary-text: #d5cfd5;
   --theme-link-hover: #ffb6c8;
   --theme-title-accent: #ffb6c8;
-  --theme-focus: #a8eeee;
+  --theme-focus: var(--theme-cyan);
   --theme-border-soft: rgb(245 240 232 / 22%);
   --theme-border-medium: rgb(245 240 232 / 35%);
   --theme-border-strong: rgb(245 240 232 / 45%);

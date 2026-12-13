@@ -5,7 +5,6 @@
   --pink: var(--theme-pink);
   --lavender: var(--theme-lavender);
   --lime: var(--theme-lime);
-  --cyan: var(--theme-cyan);
   color: var(--ink);
   background: var(--paper);
 }
@@ -27,7 +26,6 @@
 .project-category,
 .project-tags,
 .study-link-label,
-.contact-link-label,
 .page-footer,
 .journey-label {
   font-family: "DM Mono", monospace;
@@ -82,12 +80,6 @@
   max-height: 270px;
   object-fit: contain;
   object-position: center bottom;
-}
-
-.section-illustration--writing {
-  padding: 8px;
-  background: var(--theme-hero-frame);
-  border: 1px solid var(--theme-border-soft);
 }
 
 .about-section {
@@ -315,6 +307,37 @@
   font-size: 0.64rem;
 }
 
+.skill-references {
+  margin-top: 20px;
+}
+
+.skill-references .eyebrow {
+  margin-bottom: 8px;
+}
+
+.skill-reference-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 16px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.skill-reference-list a {
+  display: inline-flex;
+  min-height: 44px;
+  align-items: center;
+  gap: 6px;
+  color: var(--ink);
+  font: 0.68rem "DM Mono", monospace;
+  text-underline-offset: 4px;
+}
+
+.skill-reference-list a:hover {
+  color: var(--theme-link-hover);
+}
+
 .journey-section {
   background: var(--theme-journey-bg);
   color: var(--theme-journey-ink);
@@ -327,9 +350,6 @@
 
 .journey-section .section-illustration--walking {
   max-height: 290px;
-  padding: 8px;
-  background: var(--theme-hero-frame);
-  border: 1px solid var(--theme-border-soft);
 }
 
 .journey-grid {
@@ -438,9 +458,6 @@
   display: block;
   width: 100%;
   max-height: 260px;
-  padding: 8px;
-  border: 1px solid var(--theme-border-soft);
-  background: var(--theme-hero-frame);
   object-fit: contain;
   object-position: center bottom;
 }
@@ -466,7 +483,20 @@
 .contact-links {
   display: grid;
   justify-items: start;
-  gap: 8px;
+  gap: 4px;
+}
+
+.contact-link-groups {
+  display: grid;
+  gap: 22px;
+}
+
+.contact-link-group-title {
+  margin: 0 0 6px;
+  color: var(--concrete);
+  font: 0.64rem "DM Mono", monospace;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
 }
 
 .contact-link {

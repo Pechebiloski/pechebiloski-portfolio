@@ -1,3 +1,4 @@
+import { ArrowUpRight } from "lucide-react";
 import { studyInterests, practicedSkills } from "../data/profile";
 import SectionHeading from "./SectionHeading";
 
@@ -18,6 +19,25 @@ export default function SkillsSection() {
               <p className="eyebrow">{skill.index}</p>
               <h3>{skill.title}</h3>
               <p>{skill.detail}</p>
+              {skill.references && (
+                <div className="skill-references">
+                  <p className="eyebrow">Referências pendentes de validação</p>
+                  <ul className="skill-reference-list">
+                    {skill.references.map((reference) => (
+                      <li key={reference.href}>
+                        <a
+                          href={reference.href}
+                          target="_blank"
+                          rel="noreferrer"
+                        >
+                          {reference.title}
+                          <ArrowUpRight size={14} aria-hidden="true" />
+                        </a>
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+              )}
             </article>
           ))}
           <article className="skill-group">

@@ -21,7 +21,17 @@ export const practicedSkills = [
     index: "04 / EXPERIMENTAÇÃO",
     title: "Filtros em realidade aumentada",
     detail:
-      "Criação de filtros interativos no Effect House como experimentação criativa com lógica interativa.",
+      "Exploração independente de efeitos no TikTok Effect House, com foco em lógica interativa e experiências digitais. Esse formato pode apoiar campanhas de marca, divulgação de produtos, eventos e engajamento, sem representar experiência comercial realizada.",
+    references: [
+      {
+        title: "Natal Tech Top 3",
+        href: "https://vt.tiktok.com/ZS9aJ9s3VPPCo-dVqh9/",
+      },
+      {
+        title: "Quiz Rede de Computador",
+        href: "https://vt.tiktok.com/ZS9aJ9GU4jtLx-9DFgz/",
+      },
+    ],
   },
   {
     index: "05 / FLUXO DE TRABALHO",
@@ -52,3 +62,16 @@ export const journeyItems = [
       "Repositório com respostas a desafios de código da comunidade Tech Sisters.",
   },
 ];
+
+export const creatorLinks = [
+  {
+    label: "Instagram · Cafezinho Dev",
+    href: "https://www.instagram.com/cafezinhodev/",
+  },
+  {
+    label: "TikTok · @cafezinho.antipsicotico",
+    href: "https://www.tiktok.com/@cafezinho.antipsicotico",
+  },
+];
+
+export const contactEmail = "dev@pechebiloski.com.br";

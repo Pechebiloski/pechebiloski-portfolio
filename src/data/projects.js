@@ -21,6 +21,8 @@ export const projects = [
       "Jupyter Notebook",
     ],
     image: olistGraphic,
+    imageWidth: 1152,
+    imageHeight: 864,
     imageAlt:
       "Gráficos do projeto de análise e segmentação de clientes da Olist.",
     imageLabel: "RFM / CUSTOMER DATA",
@@ -41,13 +43,17 @@ export const projects = [
     images: [
       {
         src: techSisterBulk,
-        alt: "Tela de emissão em lote de certificados Tech Sisters, com seleção de CSV e dados do evento.",
+        alt: "Captura da tela de emissão em lote de certificados Tech Sisters.",
         label: "EMISSÃO EM LOTE",
+        width: 1436,
+        height: 763,
       },
       {
         src: techSisterCertificate,
-        alt: "Tela de certificado individual validado, com dados de participante, evento, carga horária e emissão.",
+        alt: "Captura da tela de emissão individual de certificado Tech Sisters.",
         label: "CERTIFICADO INDIVIDUAL",
+        width: 1440,
+        height: 764,
       },
     ],
     links: [
@@ -69,11 +75,15 @@ export const projects = [
         src: cidadaniaDesktop,
         alt: "Página inicial do Portal Cidadania e Juventude, com apresentação de propostas estudantis e acesso à jornada.",
         label: "PÁGINA INICIAL",
+        width: 1440,
+        height: 777,
       },
       {
         src: cidadaniaMobile,
-        alt: "Versão móvel do Portal Cidadania e Juventude, mostrando a jornada gamificada e a coleção de figurinhas.",
+        alt: "Captura da versão móvel do Portal Cidadania e Juventude.",
         label: "TELA MÓVEL",
+        width: 312,
+        height: 673,
       },
     ],
     links: [
@@ -91,6 +101,8 @@ export const projects = [
       "Projeto de agendamento desenvolvido com React e Vite.",
     technologies: ["React", "Vite"],
     image: casaAmoraHome,
+    imageWidth: 1015,
+    imageHeight: 677,
     imageAlt:
       "Página inicial da Casa Amora, com navegação do estúdio e chamada para agendar um atendimento.",
     imageLabel: "CASA AMORA",

@@ -37,14 +37,16 @@ function App() {
       <a className="skip-link" href="#about">
         Pular para o conteúdo
       </a>
-      <Hero theme={theme} onToggleTheme={toggleTheme} />
-      <div className="portfolio-page">
-        <AboutSection />
-        <ProjectsSection />
-        <SkillsSection />
-        <JourneySection />
-        <ContactSection />
-      </div>
+      <main>
+        <Hero theme={theme} onToggleTheme={toggleTheme} />
+        <div className="portfolio-page">
+          <AboutSection />
+          <ProjectsSection />
+          <SkillsSection />
+          <JourneySection />
+          <ContactSection />
+        </div>
+      </main>
     </>
   );
 }
